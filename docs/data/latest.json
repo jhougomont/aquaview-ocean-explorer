@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:01:32Z",
+  "updated": "2026-12-08T06:02:40Z",
   "update_interval_hours": 6,
   "stations": [
     {
@@ -10,9 +10,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.85,
-        "sal": 23.49,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.46,
+        "sal": 22.97,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -27,13 +27,13 @@
       "has_realtime": false,
       "status": "active",
       "current": {
-        "temp": 22.2,
-        "sal": 16.0,
-        "do": 7.5,
+        "temp": 22.0,
+        "sal": 15.8,
+        "do": 6.8,
         "turbidity": 21.0,
-        "ph": 7.8,
-        "turb": 7.0,
-        "last_obs": "2026-12-08T03:00:00+00:00"
+        "ph": 7.7,
+        "turb": 10.0,
+        "last_obs": "2026-12-08T05:00:00+00:00"
       },
       "predictions": {
         "1d": {
@@ -95,8 +95,8 @@
       "current": {
         "do": null,
         "temp": 27.2,
-        "sal": 14.35,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "sal": 15.01,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 40,
@@ -112,9 +112,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.09,
-        "sal": 3.13,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.25,
+        "sal": 3.11,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 45,
@@ -130,9 +130,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.53,
-        "sal": 35.0,
-        "last_obs": "2026-12-07T21:00:00+00:00"
+        "temp": 26.9,
+        "sal": 34.26,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -148,9 +148,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.88,
-        "sal": 8.99,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 29.03,
+        "sal": 22.01,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -166,9 +166,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.87,
-        "sal": 0.28,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 25.86,
+        "sal": 0.29,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -184,9 +184,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 23.55,
-        "sal": 35.02,
-        "last_obs": "2026-12-08T03:08:00+00:00"
+        "temp": 23.56,
+        "sal": 35.04,
+        "last_obs": "2026-12-08T05:08:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -202,9 +202,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.94,
-        "sal": 1.3,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.14,
+        "sal": 1.26,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -220,9 +220,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.82,
-        "sal": 16.82,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.39,
+        "sal": 16.73,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -238,9 +238,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.15,
-        "sal": 7.47,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 26.25,
+        "sal": 4.05,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -256,9 +256,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.66,
-        "sal": 35.06,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.93,
+        "sal": 35.03,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -274,9 +274,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.07,
-        "sal": 15.74,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.76,
+        "sal": 15.8,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -292,9 +292,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.9,
-        "sal": 1.17,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.23,
+        "sal": 1.04,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -310,9 +310,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.76,
-        "sal": 7.17,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 26.68,
+        "sal": 4.26,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -328,9 +328,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.93,
-        "sal": 6.48,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.31,
+        "sal": 11.4,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -345,13 +345,13 @@
       "has_realtime": true,
       "status": "active",
       "current": {
-        "do": 6.0,
-        "temp": 20.8,
+        "do": 5.8,
+        "temp": 20.4,
         "sal": 26.6,
         "turbidity": 14.0,
         "ph": 7.2,
         "turb": 13.0,
-        "last_obs": "2026-12-08T03:00:00+00:00"
+        "last_obs": "2026-12-08T05:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -428,9 +428,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.99,
-        "sal": 24.42,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.97,
+        "sal": 25.23,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -446,9 +446,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.65,
-        "sal": 1.36,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 26.74,
+        "sal": 1.54,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -464,9 +464,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.68,
-        "sal": 35.81,
-        "last_obs": "2026-12-08T03:08:00+00:00"
+        "temp": 26.56,
+        "sal": 35.86,
+        "last_obs": "2026-12-08T05:08:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 45,
@@ -482,12 +482,12 @@
       "status": "active",
       "current": {
         "do": 7.4,
-        "temp": 20.5,
-        "sal": 29.3,
+        "temp": 20.3,
+        "sal": 30.3,
         "turbidity": 36.0,
         "ph": 8.1,
-        "turb": 3.0,
-        "last_obs": "2026-12-08T03:15:00+00:00"
+        "turb": 4.0,
+        "last_obs": "2026-12-08T05:15:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 14,
@@ -550,9 +550,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.68,
-        "sal": 17.21,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.41,
+        "sal": 18.91,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -568,9 +568,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.13,
-        "sal": 36.29,
-        "last_obs": "2026-12-08T02:35:00+00:00"
+        "temp": 27.21,
+        "sal": 36.3,
+        "last_obs": "2026-12-08T04:35:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -586,9 +586,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.75,
+        "temp": 26.32,
         "sal": 0.21,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -604,9 +604,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.94,
-        "sal": 33.26,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.77,
+        "sal": 33.44,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -656,9 +656,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.99,
-        "sal": 1.62,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.94,
+        "sal": 5.04,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -696,9 +696,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.24,
+        "temp": 28.05,
         "sal": 0.61,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -714,9 +714,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.39,
-        "sal": 10.97,
-        "last_obs": "2026-12-07T21:00:00+00:00"
+        "temp": 27.95,
+        "sal": 10.93,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -732,9 +732,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.56,
+        "temp": 27.71,
         "sal": 13.88,
-        "last_obs": "2026-12-07T21:00:00+00:00"
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -750,9 +750,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.02,
-        "sal": 28.3,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.35,
+        "sal": 28.22,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -768,9 +768,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.64,
+        "temp": 27.22,
         "sal": 35.69,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -786,9 +786,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 30.03,
-        "sal": 24.11,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 29.73,
+        "sal": 24.55,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -804,9 +804,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.63,
-        "sal": 27.86,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.61,
+        "sal": 27.95,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -914,9 +914,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 30.37,
-        "sal": 32.43,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.51,
+        "sal": 32.95,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -931,12 +931,12 @@
       "has_realtime": true,
       "status": "active",
       "current": {
-        "do": 8.1,
-        "temp": 19.2,
-        "sal": 23.6,
+        "do": 8.2,
+        "temp": 19.3,
+        "sal": 23.9,
         "turbidity": 14.0,
         "ph": 8.3,
-        "last_obs": "2026-12-08T03:15:00+00:00",
+        "last_obs": "2026-12-08T05:15:00+00:00",
         "turb": 5.0
       },
       "last_observation": "2026-02-22",
@@ -1000,9 +1000,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 26.82,
-        "sal": 26.95,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 26.61,
+        "sal": 28.02,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1019,8 +1019,8 @@
       "current": {
         "do": null,
         "temp": 28.06,
-        "sal": 16.71,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "sal": 17.23,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1035,13 +1035,13 @@
       "has_realtime": true,
       "status": "active",
       "current": {
-        "do": 7.8,
-        "temp": 18.8,
-        "sal": 28.5,
+        "do": 7.6,
+        "temp": 18.6,
+        "sal": 28.6,
         "turbidity": 219.0,
         "ph": 8.2,
-        "last_obs": "2026-12-08T03:15:00+00:00",
-        "turb": 8.0
+        "last_obs": "2026-12-08T04:15:00+00:00",
+        "turb": 31.0
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1108,9 +1108,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.52,
-        "sal": 10.74,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.28,
+        "sal": 11.56,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-19",
       "days_of_data": 46,
@@ -1125,13 +1125,13 @@
       "has_realtime": true,
       "status": "active",
       "current": {
-        "do": 7.3,
+        "do": 7.2,
         "temp": 20.0,
         "sal": 34.1,
         "turbidity": 14.0,
         "ph": 8.1,
-        "turb": 5.0,
-        "last_obs": "2026-12-08T03:00:00+00:00"
+        "turb": 4.0,
+        "last_obs": "2026-12-08T05:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1226,9 +1226,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 27.1,
-        "sal": 0.84,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 26.66,
+        "sal": 0.63,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1312,9 +1312,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.35,
-        "sal": 32.76,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 27.98,
+        "sal": 32.44,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1376,9 +1376,9 @@
       "status": "active",
       "current": {
         "do": null,
-        "temp": 28.28,
-        "sal": 12.44,
-        "last_obs": "2026-12-07T22:00:00+00:00"
+        "temp": 28.09,
+        "sal": 13.26,
+        "last_obs": "2026-12-08T04:00:00+00:00"
       },
       "last_observation": "2026-02-22",
       "days_of_data": 46,
@@ -1393,7 +1393,7 @@
       "has_realtime": false,
       "status": "historical_only",
       "current": {
-        "temp": 19.0
+        "temp": 18.8
       },
       "predictions": null,
       "model_type": "timesfm",
@@ -1431,7 +1431,7 @@
       "has_realtime": false,
       "status": "monitoring",
       "current": {
-        "temp": 21.4
+        "temp": 21.1
       },
       "predictions": null,
       "model_type": "timesfm",
@@ -1501,13 +1501,13 @@
       "has_realtime": false,
       "status": "historical_only",
       "current": {
-        "sal": 16.5,
-        "do": 8.2,
+        "sal": 17.0,
+        "do": 7.6,
         "turbidity": 8.0,
-        "turb": 11.0,
-        "last_obs": "2026-12-08T03:00:00+00:00",
-        "temp": 21.9,
-        "ph": 8.0
+        "turb": 10.0,
+        "last_obs": "2026-12-08T05:00:00+00:00",
+        "temp": 22.1,
+        "ph": 7.9
       },
       "predictions": null,
       "model_type": "timesfm",
@@ -1542,13 +1542,13 @@
       "has_realtime": false,
       "status": "active",
       "current": {
-        "temp": 20.2,
-        "sal": 28.3,
-        "do": 7.4,
+        "temp": 19.5,
+        "sal": 28.1,
+        "do": 7.1,
         "turbidity": 26.0,
-        "ph": 7.7,
+        "ph": 7.6,
         "turb": 5.0,
-        "last_obs": "2026-12-08T03:00:00+00:00"
+        "last_obs": "2026-12-08T05:00:00+00:00"
       },
       "predictions": {
         "1d": {
@@ -1612,12 +1612,12 @@
       "has_realtime": false,
       "status": "active",
       "current": {
-        "temp": 19.1,
+        "temp": 19.0,
         "sal": 27.6,
-        "do": 7.8,
+        "do": 7.9,
         "turbidity": 336.0,
         "ph": 8.3,
-        "last_obs": "2026-12-08T03:00:00+00:00",
+        "last_obs": "2026-12-08T05:00:00+00:00",
         "turb": 23.0
       },
       "predictions": {
@@ -1678,13 +1678,13 @@
       "has_realtime": false,
       "status": "active",
       "current": {
-        "temp": 27.1,
-        "sal": 32.7,
-        "do": 6.0,
+        "temp": 26.8,
+        "sal": 33.4,
+        "do": 5.7,
         "turbidity": 11.0,
         "ph": 7.9,
-        "turb": 6.0,
-        "last_obs": "2026-12-08T03:00:00+00:00"
+        "turb": 4.0,
+        "last_obs": "2026-12-08T05:00:00+00:00"
       },
       "predictions": {
         "1d": {
